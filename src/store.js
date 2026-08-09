@@ -1,12 +1,9 @@
-import { createStore, applyMiddleware, compose } from 'redux';
-import createSagaMiddleware from 'redux-saga';
+import { createStore } from 'redux';
 import undoable from 'redux-undo';
 import rootReducer from './reducers';
-import rootSaga from './sagas';
 
 const initHistory = JSON.parse(localStorage.getItem('state') || 'null');
 
-const sagaMiddleware = createSagaMiddleware();
 /* eslint-disable no-underscore-dangle */
 const args = [
   undoable(rootReducer, {
@@ -20,19 +17,10 @@ if (initHistory) {
 }
 
 if (window.__REDUX_DEVTOOLS_EXTENSION__) {
-  args.push(
-    compose(
-      applyMiddleware(sagaMiddleware),
-      // Redux devtools necessary code
-      window.__REDUX_DEVTOOLS_EXTENSION__()
-    )
-  );
-} else {
-  args.push(applyMiddleware(sagaMiddleware));
+  args.push(window.__REDUX_DEVTOOLS_EXTENSION__());
 }
 
 const store = createStore(...args);
-sagaMiddleware.run(rootSaga);
 
 // Call this function while redux state changed,
 // this callback save redux state to localStorage

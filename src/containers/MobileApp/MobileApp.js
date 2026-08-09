@@ -128,7 +128,7 @@ export default class MobileApp extends Component {
                 <img src={undoSvg} alt="undo" />
               </WrapperButton>
               <WrapperButton onClick={this.props.onReset} cls={styles.last}>
-                <img src={resetSvg} alt="reset" />
+                <img src={resetSvg} alt="restart game" />
               </WrapperButton>
             </div>
           </div>

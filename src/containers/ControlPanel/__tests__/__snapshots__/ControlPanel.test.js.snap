@@ -41,7 +41,7 @@ exports[`<ControlPanel /> component render 1`] = `
         onClick={[Function]}
       >
         <img
-          alt="reset"
+          alt="restart game"
           src="reset.svg"
         />
       </button>

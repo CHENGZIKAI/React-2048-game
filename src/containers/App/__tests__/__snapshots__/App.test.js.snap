@@ -248,7 +248,7 @@ exports[`<MobileApp /> component render 1`] = `
                 onClick={[Function]}
               >
                 <img
-                  alt="reset"
+                  alt="restart game"
                   src="reset.svg"
                 />
               </button>
@@ -368,7 +368,7 @@ exports[`<MobileApp /> component render 1`] = `
                 onClick={[Function]}
               >
                 <img
-                  alt="reset"
+                  alt="restart game"
                   src="reset.svg"
                 />
               </button>

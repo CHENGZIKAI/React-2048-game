@@ -32,7 +32,7 @@ export class GameOver extends React.Component {
             </div>
             <div className={styles.buttonWrapper}>
               <button className={styles.button} onClick={onReset}>
-                <img src={resetSvg} alt="reset" />
+                <img src={resetSvg} alt="restart game" />
               </button>
             </div>
           </div>

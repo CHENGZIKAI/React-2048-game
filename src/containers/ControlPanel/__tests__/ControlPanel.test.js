@@ -98,7 +98,7 @@ describe('<ControlPanel />', () => {
     ins.keyDownHandler({ keyCode: 38, preventDefault });
     expect(preventDefault.mock.calls.length).toBe(1);
 
-    panel.find('[alt="reset"]').simulate('click');
+    panel.find('[alt="restart game"]').simulate('click');
     jest.runAllTimers();
     expect(reset.mock.calls.length).toBe(1);
 

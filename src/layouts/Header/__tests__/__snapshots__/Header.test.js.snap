@@ -11,57 +11,15 @@ exports[`<Header /> component render 1`] = `
       <li
         className="title"
       >
-        <a
-          aria-current="true"
-          className="active"
-          href="/"
-          onClick={[Function]}
-          style={Object {}}
-        >
-          Home
-        </a>
-      </li>
-      <li
-        className="link"
-      >
-        <a
-          aria-current={false}
-          className={undefined}
-          href="/ranking"
-          onClick={[Function]}
-          style={undefined}
-        >
-          Ranking
-        </a>
-      </li>
-      <li
-        className="link"
-      >
-        <a
-          aria-current={false}
-          className={undefined}
-          href="/comments"
-          onClick={[Function]}
-          style={undefined}
-        >
-          Comments
-        </a>
+        Home
       </li>
       <li
         className="spacer"
       />
-      <li>
-        <a
-          href="https://github.com/devrsi0n/React-2048-game"
-          rel="noopener noreferrer"
-          target="_blank"
-        >
-          <img
-            alt="github repo"
-            className="icon"
-            src="github-white.png"
-          />
-        </a>
+      <li
+        className="link"
+      >
+        MIT · Offline
       </li>
     </ul>
   </nav>

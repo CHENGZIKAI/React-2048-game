@@ -243,7 +243,7 @@ exports[`<App /> component render 1`] = `
               onClick={[Function]}
             >
               <img
-                alt="reset"
+                alt="restart game"
                 src="reset.svg"
               />
             </button>
@@ -363,7 +363,7 @@ exports[`<App /> component render 1`] = `
               onClick={[Function]}
             >
               <img
-                alt="reset"
+                alt="restart game"
                 src="reset.svg"
               />
             </button>

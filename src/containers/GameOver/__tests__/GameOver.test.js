@@ -24,7 +24,7 @@ describe('<GameOver />', () => {
     const gameover = mount(
       <GameOver score={123} gameOver={false} onReset={fn} />
     );
-    gameover.find("[alt='reset']").simulate('click');
+    gameover.find("[alt='restart game']").simulate('click');
     expect(fn.mock.calls.length).toBe(1);
   });
 });

@@ -1,7 +1,8 @@
 {
   "name": "react-2048-game",
   "version": "0.1.0",
-  "homepage": "https://re2048.herokuapp.com/",
+  "homepage": ".",
+  "packageManager": "yarn@1.22.22",
   "repository": "https://github.com/devrsi0n/React-2048-game",
   "license": "MIT",
   "dependencies": {
@@ -17,7 +18,6 @@
     "react-router": "4.2.0",
     "react-router-dom": "4.2.2",
     "redux": "3.7.2",
-    "redux-saga": "0.16.0",
     "redux-undo": "1.0.1",
     "whatwg-fetch": "2.0.4"
   },
@@ -28,6 +28,7 @@
     "build": "node scripts/build.js",
     "analyze": "cross-env ANALYZE=true npm run build",
     "test": "node scripts/test.js",
+    "test:release": "node --test tests/release-contract.test.js",
     "ci": "cross-env CI=true npm run test",
     "codecov": "codecov",
     "deploy": "sh ./scripts/deploy.sh"
@@ -131,6 +132,7 @@
       ],
       "no-plusplus": 0,
       "no-console": 0,
+      "linebreak-style": 0,
       "class-methods-use-this": 0,
       "no-restricted-syntax": 0
     }
@@ -201,13 +203,13 @@
     "jest-enzyme": "4.2.0",
     "jest-localstorage-mock": "2.2.0",
     "lint-staged": "7.3.0",
-    "node-sass": "4.14.1",
+    "sass": "1.32.13",
     "postcss-flexbugs-fixes": "3.3.0",
     "postcss-loader": "2.1.6",
     "prettier": "1.10.2",
     "react-dev-utils": "5.0.0",
     "react-test-renderer": "16.2.0",
-    "sass-loader": "6.0.7",
+    "sass-loader": "7.3.1",
     "style-loader": "0.20.2",
     "stylelint": "9.10.1",
     "stylelint-config-sass-guidelines": "4.1.0",

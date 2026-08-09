@@ -160,7 +160,7 @@ export default class ControlPanel extends Component {
             <img src={undoSvg} alt="undo" />
           </WrapperButton>
           <WrapperButton onClick={debounce(this.props.onReset, delay)}>
-            <img src={resetSvg} alt="reset" />
+            <img src={resetSvg} alt="restart game" />
           </WrapperButton>
         </div>
         <WrapperButton

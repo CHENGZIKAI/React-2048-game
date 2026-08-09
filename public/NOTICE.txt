@@ -1,0 +1,9 @@
+React 2048 maintained distribution
+
+Based on devrsi0n/React-2048-game at source commit
+d348adece13e466a35bdfd37acf45486d39beec0.
+
+Maintenance changes preserve the original MIT license while removing remote
+analytics, comments, rankings, navigation, service-worker persistence, and
+CDN runtime dependencies. The game is packaged as a self-contained static
+desktop and touch-compatible web game.
