@@ -1,4 +1,4 @@
-@import '../../assets/styles/vars';
+@use '../../assets/styles/vars' as *;
 
 .board {
   border-collapse: separate;

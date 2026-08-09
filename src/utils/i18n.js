@@ -29,9 +29,9 @@ const data = {
     tipTitle: { cn: '提示', en: 'Tips' },
     tipContent: {
       cn:
-        '使用键盘箭头键（或 WASD ）控制方块;反悔了？点回退按钮回退到上一步的状态。想要上排行榜？先去留言面板登录吧。',
+        '使用键盘箭头键（或 WASD）控制方块；反悔了？点回退按钮回到上一步。',
       en:
-        'Use keyboard arrow keys (or `WASD` if you like) control blocks;Click undo button to revert to last step status if you regrets。You score will upload to ranking list after you login at `Comments` panel'
+        'Use the arrow keys or WASD to move the tiles. Use undo to return to the previous step.'
     },
     commentTitle: {
       cn: '欢迎留 <span>tu</span> 言 <span>cao</span>',

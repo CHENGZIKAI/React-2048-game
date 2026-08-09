@@ -4,6 +4,7 @@ import debounce from 'lodash.debounce';
 
 import WrapperButton from '../../components/WrapperButton';
 import Speaker from '../../components/Speaker';
+import { isMovementKeyCode } from '../../utils/keyboard';
 import styles from './controlPanel.scss';
 import resetSvg from '../../assets/svg/reset.svg';
 import undoSvg from '../../assets/svg/undo.svg';
@@ -45,9 +46,13 @@ export default class ControlPanel extends Component {
     };
 
     const { delay } = this.props;
-    this.keyUpHandler = debounce(this.handleKeyUp, delay, {
-      leading: true
+    this.moveKeyHandler = debounce(this.handleKeyUp, delay, {
+      leading: true,
+      trailing: false
     });
+    this.keyUpHandler = event => {
+      if (isMovementKeyCode(event.keyCode)) this.moveKeyHandler(event);
+    };
   }
 
   componentWillMount() {
@@ -62,6 +67,7 @@ export default class ControlPanel extends Component {
     // avoid memory leak
     document.removeEventListener('keyup', this.keyUpHandler, false);
     document.removeEventListener('keydown', this.keyDownHandler, false);
+    this.moveKeyHandler.cancel();
   }
 
   keyDownHandler = e => {

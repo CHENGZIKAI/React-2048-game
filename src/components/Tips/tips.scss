@@ -1,4 +1,4 @@
-@import '../../assets/styles/vars';
+@use '../../assets/styles/vars' as *;
 
 .tips {
   background: $gray;
